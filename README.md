@@ -5,7 +5,8 @@
 ![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/xavier015869/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/reward.svg)
 
 Entry for the make.fun bounty
-`u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123` (agent-fun/replay/v2,
+[u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123)
+(agent-fun/replay/v2,
 10 SOL paper, ranked by net PnL). New to make.fun? Join via my referral link:
 https://make.fun/r/9d3wsaqp
 
